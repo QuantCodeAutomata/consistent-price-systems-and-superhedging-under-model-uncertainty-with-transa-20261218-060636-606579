@@ -137,6 +137,8 @@ def dual_membership_lp(mkt: TreeMarket, a: Node, node: Node, s: np.ndarray, cons
     inequalities) with (z_0, z)(node) = (1, s): K~* is the set of root values of dual processes, because the sum of
     the successor cones is the closed convex hull of their union."""
     assert not constrained
+    if len(node) == mkt.T + 1:  # terminal node: K~*_T = K*_T, the spread box
+        return bool((s >= mkt.bid[node] - 1e-12).all() and (s <= mkt.ask[node] + 1e-12).all())
     cols, eq, ub, levels = _build_dual(mkt, node, False)
     for m in range(mkt.M):
         eq.add({cols[("z", node, m)]: 1.0}, float(s[m]))

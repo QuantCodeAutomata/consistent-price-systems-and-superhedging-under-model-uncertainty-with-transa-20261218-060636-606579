@@ -1,0 +1,23 @@
+{
+  "Ktilde_nonempty_at_NA_nodes": 51,
+  "Ktilde_nonempty_at_arbitrage_nodes": 22,
+  "arbitrage_strategies_valid": 47,
+  "cps_valid": 51,
+  "membership_agree": 1813,
+  "membership_points": 1813,
+  "min_terminal_mass_over_nodes": 0.005273368877232968,
+  "n_arbitrage_nodes": 47,
+  "n_initial_nodes": 98,
+  "n_markets": 40,
+  "n_markets_NA": 15,
+  "n_markets_with_arbitrage": 25,
+  "n_markets_with_zero_spread_node": 39,
+  "n_nodes_NA": 51,
+  "n_random_strategies": 1020,
+  "remark32_holds": 51,
+  "shadow_value_ok_nodes": 51,
+  "shadow_value_worst_violation": 3.552713678800501e-15,
+  "thm31_market_agreement": 40,
+  "thm31_node_agreement": 98,
+  "z_process_valid": 51
+}

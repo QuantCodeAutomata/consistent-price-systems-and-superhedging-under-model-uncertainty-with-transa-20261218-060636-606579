@@ -23,16 +23,16 @@ def _jsonable(x):
     return x
 
 
-def save_summary(name: str, metrics: Dict, table: Optional[pd.DataFrame] = None, out_dir: str = config.RESULTS_DIR) -> None:
+def save_summary(name: str, metrics: Dict, table: Optional[pd.DataFrame] = None, out_dir: Optional[str] = None) -> None:
     """Write ``<name>_metrics.json`` and optionally ``<name>_table.csv`` (rows: checks/settings, never dates)."""
-    path = Path(out_dir)
+    path = Path(out_dir or config.RESULTS_DIR)
     path.mkdir(exist_ok=True)
     (path / f"{name}_metrics.json").write_text(json.dumps(_jsonable(metrics), indent=2, sort_keys=True))
     if table is not None:
         table.to_csv(path / f"{name}_table.csv", index=False)
 
 
-def scatter_plot(name: str, x, y, xlabel: str, ylabel: str, title: str, out_dir: str = config.RESULTS_DIR) -> None:
+def scatter_plot(name: str, x, y, xlabel: str, ylabel: str, title: str, out_dir: Optional[str] = None) -> None:
     """Static scatter of two cross-sectional quantities with the 45-degree line."""
     x, y = np.asarray(x, float), np.asarray(y, float)
     fig, ax = plt.subplots(figsize=(5, 5))
@@ -45,6 +45,7 @@ def scatter_plot(name: str, x, y, xlabel: str, ylabel: str, title: str, out_dir:
     ax.set_ylabel(ylabel)
     ax.set_title(title)
     fig.tight_layout()
-    Path(out_dir).mkdir(exist_ok=True)
-    fig.savefig(Path(out_dir) / f"{name}.png", dpi=120)
+    out = Path(out_dir or config.RESULTS_DIR)
+    out.mkdir(exist_ok=True)
+    fig.savefig(out / f"{name}.png", dpi=120)
     plt.close(fig)

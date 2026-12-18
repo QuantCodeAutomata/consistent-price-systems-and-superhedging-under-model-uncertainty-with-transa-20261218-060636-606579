@@ -58,7 +58,7 @@ def main() -> None:
     args = ap.parse_args()
     rng = np.random.default_rng(config.SEED + 2)
     recs = [check_market(rng, random_sp_market(rng, m_max=config.EXP2_M_MAX)) for _ in range(args.n_markets)]
-    df = pd.DataFrame(recs)
+    df = pd.DataFrame(recs).reindex(columns=sorted({k for r in recs for k in r} | {"arb_valid", "cps_valid", "constructive_valid", "separator_valid"}))
     pairs = [p for r in recs for p in r.get("pairs", [])]
     pl = df[df.na_plus]
     ordered = pl.ordering_ok.dropna().astype(bool)

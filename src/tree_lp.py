@@ -188,7 +188,7 @@ def _build_dual(mkt: TreeMarket, a: Node, constrained: bool, extra_t: bool = Fal
     for t, lev in enumerate(levels):
         for b in lev:
             bid, ask = mkt.bid[b], mkt.ask[b]
-            if t < T:
+            if len(b) - 1 < T:
                 children = succ(b, K)
                 row = {cols[("z0", b)]: 1.0}
                 for c in children:
@@ -204,7 +204,7 @@ def _build_dual(mkt: TreeMarket, a: Node, constrained: bool, extra_t: bool = Fal
                         eq.add(row)
             for m in range(M):
                 ub.add({cols[("z", b, m)]: 1.0, cols[("z0", b)]: -ask[m]}, 0.0)  # z_m <= ask z_0
-                if not (constrained and t == 0):  # initial lower bound is absent in the constrained dual
+                if not (constrained and b == a):  # initial lower bound is absent in the constrained dual
                     ub.add({cols[("z0", b)]: bid[m], cols[("z", b, m)]: -1.0}, 0.0)  # bid z_0 <= z_m
     if extra_t:
         for b in levels[-1]:

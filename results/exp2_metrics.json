@@ -1,0 +1,20 @@
+{
+  "arbitrage_valid": 18,
+  "constructive_ask_bid_valid": 132,
+  "cps_valid": 132,
+  "hierarchy_M_subset_Mhat": 150,
+  "hierarchy_NA_implies_NAplus": 150,
+  "max_duality_gap": 3.3306690738754696e-15,
+  "max_full_support_gap": 4.1948424397197925e-05,
+  "mixing_feasible_markets": 132,
+  "n_claims": 660,
+  "n_constrained_arbitrage": 18,
+  "n_markets": 150,
+  "n_na_and_na_plus": 106,
+  "n_na_plus": 132,
+  "n_na_plus_but_arbitrage_unconstrained": 26,
+  "ordering_markets_checked": 106,
+  "ordering_markets_holding": 106,
+  "separator_valid": 132,
+  "thm23_agreement": 150
+}

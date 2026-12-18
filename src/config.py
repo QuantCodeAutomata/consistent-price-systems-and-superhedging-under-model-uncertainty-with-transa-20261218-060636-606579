@@ -56,6 +56,7 @@ EXP4_N_MEMBERSHIP_POINTS = 25  # random points per node for K~* membership (recu
 EXP5_N_MARKETS = 400  # number of random arbitrage-free trees
 EXP5_N_CLAIMS = 3  # random cash claims per tree
 EXP5_CLAIM_SCALE = 5.0  # scale of the payoff range of random claims ("wide payoff ranges")
+TMIN_FRACTION = 1e-3  # lower bound on every terminal weight z_0(T,b) as a fraction of the largest attainable smallest weight t*, for the full-support supremum check; not specified in the paper
 
 # ---------------------------------------------------------------- exp 6 (Thm 3.3, 3.4, Lemma 3.2, Appendix A.2)
 EXP6_N_MARKETS = 400  # number of random constrained trees

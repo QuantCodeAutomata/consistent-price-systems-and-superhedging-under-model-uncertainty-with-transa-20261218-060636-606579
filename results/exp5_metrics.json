@@ -1,0 +1,23 @@
+{
+  "band_lower_le_upper": 123,
+  "band_strict_nodes": 123,
+  "claims_nodes_checked": 123,
+  "dual_objective_equals_conditional_expectation": 123,
+  "global_pasting_ok_markets": 15,
+  "markets_NA_used": 15,
+  "markets_generated": 48,
+  "max_mixing_deviation_at_smallest_eps": 0.0008594166569118045,
+  "max_node_dual_value_abs": 4.897427356904325,
+  "max_primal_dual_gap": 1.4210854715202004e-14,
+  "max_tmin_value_gap": 0.005699632882500083,
+  "mixing_cps_valid": 123,
+  "mixing_eps_grid": [
+    0.1,
+    0.01,
+    0.001,
+    0.0001
+  ],
+  "mixing_expectation_matches": 123,
+  "mixing_monotone_in_eps": 123,
+  "tmin_fraction_of_t_star": 0.001
+}

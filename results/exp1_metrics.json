@@ -1,0 +1,25 @@
+{
+  "agreement_proportional": "3/3",
+  "agreement_random": "5/5",
+  "arbitrage_valid_under_P": 2,
+  "band_ok_markets": 6,
+  "cone_agreement": 8,
+  "cps_from_q_valid": 6,
+  "cps_valid": 6,
+  "lemma21": {
+    "all_three_agree": 500,
+    "trials": 500
+  },
+  "max_duality_gap": 1.3322676295501878e-14,
+  "max_full_support_gap": 2.680803152388389e-05,
+  "mixing_feasible_markets": 6,
+  "n_arbitrage": 2,
+  "n_claims": 30,
+  "n_markets": 8,
+  "n_no_arbitrage": 6,
+  "no_arbitrage_proportional": 2,
+  "no_arbitrage_random": 4,
+  "separator_cps_valid": 6,
+  "separator_min_Q": 0.008045322350019797,
+  "thm21_agreement": 8
+}
