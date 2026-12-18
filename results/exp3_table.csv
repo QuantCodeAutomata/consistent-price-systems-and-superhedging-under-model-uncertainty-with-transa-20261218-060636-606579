@@ -1,0 +1,6 @@
+upper,lower,na_plus,n
+False,False,False,204
+False,False,True,165
+False,True,False,10
+False,True,True,224
+True,True,True,897
